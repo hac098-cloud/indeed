@@ -1,0 +1,17 @@
+{
+  "firstName": "YOUR_FIRST_NAME",
+  "lastName": "YOUR_LAST_NAME",
+  "email": "you@example.com",
+  "phone": "+1 555 555 0100",
+  "location": "San Francisco, CA",
+  "resumePath": "./private/resume.pdf",
+  "workAuthorization": true,
+  "sponsorshipRequired": false,
+  "yearsExperience": 5,
+  "preferences": {
+    "queries": ["full stack software engineer AI"],
+    "locations": ["San Francisco, CA"],
+    "remoteOnly": false,
+    "salaryMinimum": 150000
+  }
+}
